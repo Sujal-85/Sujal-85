@@ -38,8 +38,8 @@
 
 I'm a **full-stack developer and Flutter engineer** from Thane, India 🇮🇳. I take products from the first conversation to the Play Store and production: design, frontend, backend, WhatsApp flows, and the cloud they run on.
 
-- 👨‍💻 **Junior Software Engineer (React Native)** at **Dynamisch LLP**, Pune
-- 🚀 **Founder** of **[Creoai.ai](https://portfolio.creoai.in)**, a product studio building apps and automations for businesses
+- <img src="assets/companies/dynamisch.png" width="18" align="center" /> **Junior Software Engineer (React Native)** at **Dynamisch LLP**, Pune
+- <img src="assets/companies/creoai.png" width="18" align="center" /> **Founder** of **[Creoai.ai](https://portfolio.creoai.in)**, a product studio building apps and automations for businesses
 - 🧠 Exploring AI agents, RAG and MCP inside real products
 - 🤝 Open to freelance work and collaboration
 
@@ -47,16 +47,27 @@ I'm a **full-stack developer and Flutter engineer** from Thane, India 🇮🇳. 
 
 ### 🛠️ Things I've built
 
-| Project | What it does | Built with |
-|---|---|---|
-| 🔥 **[FireOTA](https://fireota.creoai.in)** | Over-the-air updates for React Native & Flutter apps, with staged rollouts and one-click rollback. Bundles stay in **your own** storage. 4,000+ npm downloads. | TanStack Start · Supabase · Kotlin · Swift · Dart |
-| 💬 **[Flowza](https://flowza.creoai.in)** | A WhatsApp CRM that runs lead follow-ups, reminders and replies automatically. Live with paying businesses. | Next.js · Supabase · pgvector · WhatsApp Cloud API · MCP |
-| 💸 **[Cashly](https://play.google.com/store/apps/details?id=com.dynamisch.expensetracker)** | An expense tracker that fills itself in from bank and UPI SMS, with an AI receipt scanner and money assistant. On Play Store, rated 4.2★. | Flutter · Firebase · Gemini AI |
-| 🌱 **[Ratnagreen](https://play.google.com/store/apps/details?id=com.ratnagreen.business)** | The full operations app, website and admin hub for an organic waste management company. | Flutter · Node.js · Cloud Run · n8n · Shorebird |
-| 🤖 **[Delegra](https://github.com/Sujay-Dynamisch/Delegra)** | Open source: orchestrate coding agents on the AI plans you already pay for, running locally. | Next.js · React Flow · Claude Code CLI |
-| 🩺 **SpringOne** | Patient records, the doctor's queue and WhatsApp follow-ups for a skin clinic, in one app. | Flutter · TanStack Start · Firestore |
+| | Project | What it does | Built with |
+|:-:|---|---|---|
+| <img src="assets/projects/fireota.png" width="44" /> | **[FireOTA](https://fireota.creoai.in)** | Over-the-air updates for React Native & Flutter apps, with staged rollouts and one-click rollback. Bundles stay in **your own** storage. 4,000+ npm downloads. | TanStack Start · Supabase · Kotlin · Swift · Dart |
+| <img src="assets/projects/whatsapp-crm.png" width="44" /> | **[Flowza](https://flowza.creoai.in)** | A WhatsApp CRM that runs lead follow-ups, reminders and replies automatically. Live with paying businesses. | Next.js · Supabase · pgvector · WhatsApp Cloud API · MCP |
+| <img src="assets/projects/cashly.png" width="44" /> | **[Cashly](https://play.google.com/store/apps/details?id=com.dynamisch.expensetracker)** | An expense tracker that fills itself in from bank and UPI SMS, with an AI receipt scanner and money assistant. On Play Store, rated 4.2★. | Flutter · Firebase · Gemini AI |
+| <img src="assets/projects/ratnagreen.png" width="44" /> | **[Ratnagreen](https://play.google.com/store/apps/details?id=com.ratnagreen.business)** | The full operations app, website and admin hub for an organic waste management company. | Flutter · Node.js · Cloud Run · n8n · Shorebird |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/delegra-dark.svg" /><img src="assets/projects/delegra-light.svg" width="26" /></picture> | **[Delegra](https://github.com/Sujay-Dynamisch/Delegra)** | Open source: orchestrate coding agents on the AI plans you already pay for, running locally. | Next.js · React Flow · Claude Code CLI |
+| <img src="assets/projects/springone.png" width="44" /> | **SpringOne** | Patient records, the doctor's queue and WhatsApp follow-ups for a skin clinic, in one app. | Flutter · TanStack Start · Firestore |
 
 <p align="center"><a href="https://portfolio.creoai.in"><b>See all projects on my portfolio →</b></a></p>
+
+---
+
+### 💼 Experience
+
+| | Role | Where | When |
+|:-:|---|---|---|
+| <img src="assets/companies/dynamisch.png" width="40" /> | **Junior Software Engineer** · React Native | Dynamisch LLP, Pune | Jun 2026 – Present |
+| <img src="assets/companies/creoai.png" width="40" /> | **Founder** | [Creoai.ai](https://portfolio.creoai.in) | May 2026 – Present |
+| <img src="assets/companies/aivalytics.png" width="72" /> | **Full Stack Developer Intern** · deployments 40% faster | Aivalytics | Dec 2025 – Jun 2026 |
+| <img src="assets/companies/gadre.png" width="40" /> | **Web Developer Intern** · 10+ features, server load time cut 25% | Gadre Infotech | Jun 2024 |
 
 ---
 
@@ -67,7 +78,7 @@ I'm a **full-stack developer and Flutter engineer** from Thane, India 🇮🇳. 
   <img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,mysql,tailwind,docker,gcp,aws,vercel,git,figma&perline=12" />
 </p>
 
-<p align="center"><b>Plus:</b> n8n · WhatsApp Cloud API · Gemini · RAG · MCP · Shorebird · GSAP</p>
+<p align="center"><img src="assets/icons/n8n.png" height="22" align="center" /> <b>Plus:</b> n8n · WhatsApp Cloud API · Gemini · RAG · MCP · Shorebird · GSAP</p>
 
 ---
 
