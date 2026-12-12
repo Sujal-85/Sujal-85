@@ -1,274 +1,96 @@
-# <h1 align="center">👋 Hi, I'm Sujal Khedekar</h1>
+<h1 align="center">Hi, I'm Sujal Khedekar 👋</h1>
 
-<h3 align="center">
-🚀 Software Engineer • Full Stack Developer • Mobile App Developer • AI Integrator
-</h3>
+<h3 align="center">I build apps, CRMs and automations that run real businesses.</h3>
 
 <p align="center">
-  <a href="https://github.com/Sujal-85">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Flutter+%7C+React+Native+%7C+MERN+Stack+Developer;Building+AI-Powered+Applications+%F0%9F%A4%96;Automation+%26+Workflow+Engineering+%E2%9A%A1;Passionate+about+Innovation+and+Technology+%F0%9F%9A%80;Turning+Ideas+into+Real+Products+%F0%9F%92%A1" />
+  <a href="https://portfolio.creoai.in">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=820&lines=Full+Stack+%26+Flutter+Engineer;Founder+%40+Creoai.ai;Creator+of+FireOTA+%E2%80%94+OTA+updates+for+RN+%26+Flutter;WhatsApp+Automation+%E2%80%A2+AI+Agents+%E2%80%A2+Cloud" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sujal-85&label=Profile+Views&color=0e75b6&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Sujal-85?style=for-the-badge" />
-  <img src="https://img.shields.io/github/stars/Sujal-85?style=for-the-badge" />
-</p>
-
----
-
-# 🚀 About Me
-
-```yaml
-Name: Sujal Khedekar
-Role: Software Engineer | Full Stack Developer
-Location: Maharashtra, India 🇮🇳
-
-Specializations:
-  - Flutter Development
-  - React Native Development
-  - MERN Stack Development
-  - AI & LLM Integration
-  - Automation Engineering
-  - Backend Development
-  - Cloud Technologies
-
-Current Focus:
-  - AI Powered Applications
-  - React Native Ecosystem
-  - Workflow Automation
-  - Large Language Models
-  - Scalable Full Stack Systems
-```
-
-### 👨‍💻 What I'm Currently Working On
-
-* 🚀 Building **FlowLink** — AI-powered conversational payment platform
-* 📱 Developing **WhatsFlow** — AI scheduling assistant using React Native
-* 🤖 Creating intelligent automation systems using **n8n + WhatsApp APIs**
-* 🏥 Developing healthcare applications with **Flutter + Firebase**
-* 🧠 Integrating **LLMs, RAG pipelines and AI agents**
-* ☁️ Learning advanced **Cloud Architecture and DevOps**
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/sujal-khedekar-a82b05293">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:khedekarsujay720@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://kaggle.com/sujalkhedekar">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/khedekarsujay720">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com">
-<img src="https://img.shields.io/badge/LeetCode-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 💻 Tech Stack
-
-### 📱 Mobile Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,react" />
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
-
-### 🌐 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css,vite" />
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,firebase,supabase" />
-</p>
-
-### 🤖 AI & Automation
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow" />
-<img src="https://img.shields.io/badge/OpenAI-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Gemini-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-purple?style=for-the-badge"/>
-</p>
-
-### ☁️ Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=gcp,azure,docker,jenkins,linux,git,github" />
-</p>
-
-### 🎨 Design & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=figma,postman,vscode" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 💳 FlowLink
-
-> AI-Powered Conversational Payment Ecosystem
-
-* React + Node.js + MongoDB
-* AI Chat Interface
-* Payment Workflows
-* Customer & Merchant Platform
-* Real-Time Transactions
-
----
-
-## 📱 WhatsFlow
-
-> AI Enabled Smart Scheduling Assistant
-
-* React Native
-* Firebase
-* Google Calendar Integration
-* Gmail Integration
-* AI Scheduling
-* Push Notifications
-* Workflow Automation
-
----
-
-## 💬 AuraTalk
-
-> Real-Time Social Messaging Platform
-
-* MERN Stack
-* Socket.io
-* Authentication
-* Real-Time Chat
-* Notifications
-
----
-
-## 🧠 AI Skin Analyzer
-
-> AI-Based Medical Image Analysis
-
-* TensorFlow
-* FastAPI
-* Supabase
-* Computer Vision
-* AI Recommendations
-
----
-
-## 🏭 RatnaGreen ERP
-
-> Production & Inventory Management System
-
-* Flutter
-* Firebase
-* WhatsApp Automation
-* Order Management
-* Production Tracking
-
----
-
-## 🏥 MediNest
-
-> Healthcare Home Collection Platform
-
-* Flutter
-* Firebase
-* Appointment Management
-* Payment Integration
-* Reports & Analytics
-
----
-
-## 🚗 Smart Parking System
-
-> IoT + AI Smart Parking Solution
-
-* ESP32-CAM
-* Computer Vision
-* Firebase
-* Mobile App Integration
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sujal-85&show_icons=true&theme=tokyonight&count_private=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Sujal-85&theme=tokyonight"/>
-
+  <a href="https://portfolio.creoai.in"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sujal-khedekar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:khedekarsujay720@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.npmjs.com/~sujal-85"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
+  <a href="https://pub.dev/packages/fireota"><img src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/dev?id=9180043787061745803"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" /></a>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sujal-85&layout=compact&theme=tokyonight"/>
+  <img src="https://komarev.com/ghpvc/?username=Sujal-85&label=Profile+Views&color=0e75b6&style=flat-square" />
+  <a href="https://github.com/Sujal-85?tab=followers"><img src="https://img.shields.io/github/followers/Sujal-85?label=Follow&style=flat-square&logo=github" /></a>
 </p>
 
 ---
 
-# 🏆 Achievements
+### ⚡ At a glance
 
-* 🥇 First Prize — Project Exhibition 2024
-* 🏆 Technical Secretary — Brainwaves 2K25
-* 🎓 BE Information Technology Student
-* ⭐ ACM Vice Chairman
-* 🚀 Software Engineer at Dynamisch LLP
-* 💡 Full Stack Developer with AI Expertise
+<table align="center">
+  <tr>
+    <td align="center"><h3>10+</h3>Shipped projects</td>
+    <td align="center"><h3>5</h3>Client businesses</td>
+    <td align="center"><h3>4,000+</h3>npm downloads</td>
+    <td align="center"><h3>160/160</h3>pub.dev points</td>
+    <td align="center"><h3>9.4</h3>CGPA, B.E. IT</td>
+  </tr>
+</table>
+
+I'm a **full-stack developer and Flutter engineer** from Thane, India 🇮🇳. I take products from the first conversation to the Play Store and production: design, frontend, backend, WhatsApp flows, and the cloud they run on.
+
+- 👨‍💻 **Junior Software Engineer (React Native)** at **Dynamisch LLP**, Pune
+- 🚀 **Founder** of **[Creoai.ai](https://portfolio.creoai.in)**, a product studio building apps and automations for businesses
+- 🧠 Exploring AI agents, RAG and MCP inside real products
+- 🤝 Open to freelance work and collaboration
 
 ---
 
-# 🎯 2026 Goals
+### 🛠️ Things I've built
 
-* ✅ Build Production-Level AI Applications
-* ✅ Master React Native Ecosystem
-* ✅ Learn Advanced System Design
-* ✅ Build SaaS Products
-* ✅ Contribute to Open Source
-* ✅ Become a Senior Full Stack Engineer
+| Project | What it does | Built with |
+|---|---|---|
+| 🔥 **[FireOTA](https://fireota.creoai.in)** | Over-the-air updates for React Native & Flutter apps, with staged rollouts and one-click rollback. Bundles stay in **your own** storage. 4,000+ npm downloads. | TanStack Start · Supabase · Kotlin · Swift · Dart |
+| 💬 **[Flowza](https://flowza.creoai.in)** | A WhatsApp CRM that runs lead follow-ups, reminders and replies automatically. Live with paying businesses. | Next.js · Supabase · pgvector · WhatsApp Cloud API · MCP |
+| 💸 **[Cashly](https://play.google.com/store/apps/details?id=com.dynamisch.expensetracker)** | An expense tracker that fills itself in from bank and UPI SMS, with an AI receipt scanner and money assistant. On Play Store, rated 4.2★. | Flutter · Firebase · Gemini AI |
+| 🌱 **[Ratnagreen](https://play.google.com/store/apps/details?id=com.ratnagreen.business)** | The full operations app, website and admin hub for an organic waste management company. | Flutter · Node.js · Cloud Run · n8n · Shorebird |
+| 🤖 **[Delegra](https://github.com/Sujay-Dynamisch/Delegra)** | Open source: orchestrate coding agents on the AI plans you already pay for, running locally. | Next.js · React Flow · Claude Code CLI |
+| 🩺 **SpringOne** | Patient records, the doctor's queue and WhatsApp follow-ups for a skin clinic, in one app. | Flutter · TanStack Start · Firestore |
+
+<p align="center"><a href="https://portfolio.creoai.in"><b>See all projects on my portfolio →</b></a></p>
 
 ---
 
-# 🎵 Fun Facts
+### 🧰 Tech stack
 
-* 🎧 I code with Lo-Fi music.
-* ☕ Coffee + Coding = Productivity.
-* 🌌 I love building products that solve real problems.
-* 🚀 I believe technology can change lives.
-* 💡 "Creativity + Logic = Innovation"
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,js,nodejs,express,python,flask&perline=10" /><br/>
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,postgres,mysql,tailwind,docker,gcp,aws,vercel,git,figma&perline=12" />
+</p>
+
+<p align="center"><b>Plus:</b> n8n · WhatsApp Cloud API · Gemini · RAG · MCP · Shorebird · GSAP</p>
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sujal-85&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Sujal-85&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 💬 What clients say
+
+> *"Sujal digitized our organic waste management with incredible efficiency. His WhatsApp API integration and automated workflows completely transformed how we handle customer service."*
+> **Manish Apte**, Ratnagreen Techno Services
+
+> *"The mess management app Sujal developed reduced our manual workload by over 60%."*
+> **Sandeep Tambe**, Prasanna Caterers
 
 ---
 
 <p align="center">
-
-### ✨ Innovation starts with curiosity — and curiosity never ends. ✨
-
+  <b>If you build with Flutter, React Native or automation, let's connect.</b><br/>
+  ⭐ Star a repo you find useful and <a href="https://github.com/Sujal-85?tab=followers">follow me</a> to see what I ship next.
 </p>
