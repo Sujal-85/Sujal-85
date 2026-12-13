@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://portfolio.creoai.in">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=820&lines=Full+Stack+%26+Flutter+Engineer;Founder+%40+Creoai.ai;Creator+of+FireOTA+%E2%80%94+OTA+updates+for+RN+%26+Flutter;WhatsApp+Automation+%E2%80%A2+AI+Agents+%E2%80%A2+Cloud" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=820&lines=Full+Stack+%26+Flutter+Engineer;Founder+%40+Creoai;Creator+of+FireOTA+%E2%80%94+OTA+updates+for+RN+%26+Flutter;WhatsApp+Automation+%E2%80%A2+AI+Agents+%E2%80%A2+Cloud" alt="Typing SVG" />
   </a>
 </p>
 
